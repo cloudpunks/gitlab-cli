@@ -1,4 +1,4 @@
-FROM ghcr.io/cloudpunks/alpine:3.24@sha256:3a7fd091452d064e70973d5d995e1fe53557064a215512d9f6221ac83d76e301
+FROM ghcr.io/cloudpunks/alpine:3.24@sha256:87f765f830a35d0161b89035eb6254e20bb2da74cec97c2db31b10aea56b10b6
 ENTRYPOINT [""]
 
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
