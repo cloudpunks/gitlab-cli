@@ -2,7 +2,7 @@ FROM ghcr.io/cloudpunks/alpine:3.24@sha256:87f765f830a35d0161b89035eb6254e20bb2d
 ENTRYPOINT [""]
 
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli
-ENV GITLAB_CLI_VERSION=1.133.0
+ENV GITLAB_CLI_VERSION=1.135.0
 
 ARG TARGETARCH
 
